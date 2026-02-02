@@ -7,7 +7,73 @@
     "aspectMode": "fit",
     "action": {
       "type": "uri",
-      "uri": "https://line.me/"
+      "uri": "https://line.me/"<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIFF Share Page</title>
+  <!-- โหลด LIFF SDK ล่าสุด -->
+  <script src="https://static.line-scdn.net/liff/edge/2.1/sdk.js"></script>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      text-align: center; 
+      padding: 50px; 
+      background: #f6f6f6;
+    }
+    button {
+      background-color: #00c300;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #009900;
+    }
+  </style>
+</head>
+<body>
+  <h1>LIFF Share Page</h1>
+  <p>กดปุ่มด้านล่างเพื่อแชร์ข้อความผ่าน LINE</p>
+  <button id="shareBtn">แชร์ข้อความ</button>
+
+  <script>
+    async function main() {
+      try {
+        await liff.init({ liffId: "YOUR_LIFF_ID_HERE" }); // ✅ ใส่ LIFF ID ของคุณตรงนี้
+        console.log("LIFF initialized");
+
+        // ปุ่มแชร์
+        const shareBtn = document.getElementById('shareBtn');
+        shareBtn.addEventListener('click', async () => {
+          if (!liff.isApiAvailable('shareTargetPicker')) {
+            alert('ไม่สามารถแชร์ได้บนอุปกรณ์นี้');
+            return;
+          }
+
+          await liff.shareTargetPicker([
+            {
+              type: 'text',
+              text: 'ลองดู LIFF ของฉันสิ! 🌟'
+            }
+          ]);
+        });
+
+      } catch (error) {
+        console.error("LIFF initialization failed", error);
+        alert("เกิดข้อผิดพลาดในการโหลด LIFF");
+      }
+    }
+
+    main();
+  </script>
+</body>
+</html>
+
     },
     "size": "full",
     "backgroundColor": "#9400D3"
