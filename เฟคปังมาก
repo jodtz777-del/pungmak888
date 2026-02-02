@@ -44,8 +44,8 @@
   <script>
     async function main() {
       try {
-        await liff.init({ liffId: "YOUR_LIFF_ID_HERE" }); // ✅ ใส่ LIFF ID ของคุณตรงนี้
-        console.log("LIFF initialized");
+        await liff.init({ liffId: "https://liff.line.me/2009033849-q73xdTTe" }); // ✅ ใส่ LIFF ID ของคุณตรงนี้
+        console.log("2009033849-q73xdTTe");
 
         // ปุ่มแชร์
         const shareBtn = document.getElementById('shareBtn');
