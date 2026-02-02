@@ -1,0 +1,167 @@
+{
+  "type": "bubble",
+  "hero": {
+    "type": "image",
+    "url": "https://img5.pic.in.th/file/secure-sv1/-11003def55898451e06d.jpg",
+    "aspectRatio": "20:13",
+    "aspectMode": "fit",
+    "action": {
+      "type": "uri",
+      "uri": "https://line.me/"
+    },
+    "size": "full",
+    "backgroundColor": "#9400D3"
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "text",
+        "text": "เเจกเครดิตฟรี 50.",
+        "weight": "bold",
+        "size": "xl",
+        "margin": "none",
+        "color": "#FFFF00",
+        "position": "relative",
+        "align": "center"
+      },
+      {
+        "type": "box",
+        "layout": "baseline",
+        "margin": "md",
+        "contents": [
+          {
+            "type": "icon",
+            "size": "sm",
+            "url": "https://developers-resource.landpress.line.me/fx/img/review_gold_star_28.png"
+          },
+          {
+            "type": "icon",
+            "size": "sm",
+            "url": "https://developers-resource.landpress.line.me/fx/img/review_gold_star_28.png"
+          },
+          {
+            "type": "icon",
+            "size": "sm",
+            "url": "https://developers-resource.landpress.line.me/fx/img/review_gold_star_28.png"
+          },
+          {
+            "type": "icon",
+            "size": "sm",
+            "url": "https://developers-resource.landpress.line.me/fx/img/review_gold_star_28.png"
+          },
+          {
+            "type": "icon",
+            "size": "sm",
+            "url": "https://developers-resource.landpress.line.me/fx/img/review_gray_star_28.png"
+          },
+          {
+            "type": "text",
+            "text": "4.0",
+            "size": "sm",
+            "color": "#999999",
+            "margin": "md",
+            "flex": 0
+          }
+        ]
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "margin": "lg",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "baseline",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "แจกจริง",
+                "color": "#FFFF00",
+                "size": "sm",
+                "flex": 1
+              },
+              {
+                "type": "text",
+                "text": "#สล็อต #เว็บตรง #เครดิตฟรี #เครดิตฟรีล่าสุด #แจกฟรี #เครดิตฟรีกรอกโค้ด #แจกจริง2025 #ฟรี50 #สล็อตออนไลน์",
+                "wrap": true,
+                "color": "#FFFFE0",
+                "size": "sm",
+                "flex": 5
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "เวลา",
+                "color": "#FFFF00",
+                "size": "sm",
+                "flex": 1
+              },
+              {
+                "type": "text",
+                "wrap": true,
+                "color": "#FFFFE0",
+                "size": "sm",
+                "flex": 5,
+                "text": "00:00 - 24:00"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backgroundColor": "#9400D3"
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "sm",
+    "contents": [
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "uri",
+          "label": "กดรับเครดิตฟรี",
+          "uri": "https://short.care/Center-PM888"
+        },
+        "color": "#FFFF00"
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "uri",
+          "label": "แชร์ให้เพื่อน",
+          "uri": "https://liff.line.me/2009033849-q73xdTTe"
+        },
+        "color": "#FFFF00"
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [],
+        "margin": "sm",
+        "backgroundColor": "#FFFF00"
+      }
+    ],
+    "flex": 0,
+    "backgroundColor": "#9932CC"
+  },
+  "styles": {
+    "header": {
+      "separator": true
+    }
+  }
+}
